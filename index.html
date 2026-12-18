@@ -1,118 +1,532 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Nikhil Sah - Cloud Computing student portfolio">
-  <title>Nikhil Sah | Cloud Computing Portfolio</title>
-  <link rel="stylesheet" href="style.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nikhil Sah | Cloud Computing Portfolio</title>
+
+    <meta name="description"
+        content="Nikhil Sah - TYBSc IT Student and Aspiring Cloud Computing Engineer.">
+
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-  <div class="page-grid"></div>
-  <header class="site-header">
-    <nav class="navbar container">
-      <a class="logo" href="#home">NS<span>.</span></a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
-      <div class="nav-links" id="navLinks">
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#learning">Learning</a>
-        <a href="#education">Education</a>
-        <a href="#contact">Contact</a>
-      </div>
-    </nav>
-  </header>
 
-  <main>
-    <section class="hero container" id="home">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> CLOUD COMPUTING STUDENT</p>
-        <h1>Hi, I'm <span>Nikhil Sah.</span><br>Building my path in the cloud.</h1>
-        <p class="hero-text">I'm an IT student interested in cloud computing, Linux and technology. I enjoy learning how systems work and improving my technical skills step by step.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="resume.pdf" download>Download Resume <span>↓</span></a>
-          <a class="button button-outline" href="#contact">Get in Touch</a>
+    <!-- NAVIGATION -->
+    <header>
+        <nav class="navbar container">
+
+            <a href="#home" class="logo">
+                NIKHIL<span>.DEV</span>
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle"
+                aria-label="Open navigation" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#journey">Learning</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+
+        <div class="container hero-content">
+
+            <div class="hero-text">
+
+                <div class="system-status">
+                    <span class="status-dot"></span>
+                    SYSTEM ONLINE | LEARNING MODE
+                </div>
+
+                <p class="welcome">
+                    HELLO, WELCOME TO MY DIGITAL SPACE
+                </p>
+
+                <h1>
+                    Hi, I'm <span>Nikhil Sah</span>
+                </h1>
+
+                <h2>
+                    Aspiring Cloud Computing Engineer
+                </h2>
+
+                <p class="description">
+                    I'm a TYBSc IT student who enjoys exploring
+                    technology and learning how cloud systems work.
+                    I have basic knowledge of Linux commands,
+                    SQL commands, HTML and CSS.
+                    Currently, I'm building my understanding
+                    of Cloud Computing step by step.
+                </p>
+
+                <p class="robot-tag">
+                    TECHNOLOGY • CLOUD • LEARNING
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#about" class="btn primary-btn">
+                        About Me
+                    </a>
+
+                    <a href="#contact" class="btn secondary-btn">
+                        Contact Me
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- ROBOTIC CLOUD CARD -->
+            <div class="hero-visual">
+
+                <div class="visual-top">
+                    <span>MY TECH SPACE</span>
+                    <span class="online">● ONLINE</span>
+                </div>
+
+                <div class="cloud-symbol">☁</div>
+
+                <h3>Cloud Computing</h3>
+
+                <p>Exploring the world of cloud technology.</p>
+
+                <div class="terminal-box">
+                    <p>$ initializing_learning...</p>
+                    <p>$ loading_cloud_knowledge...</p>
+                    <p>$ status: <span>IN PROGRESS</span></p>
+                </div>
+
+                <div class="visual-footer">
+                    <span>NODE_01</span>
+                    <span>VERSION 1.0</span>
+                </div>
+
+            </div>
+
         </div>
-        <p class="resume-note">Add your PDF as <code>resume.pdf</code> in this folder to enable the download.</p>
-      </div>
-      <div class="hero-panel">
-        <div class="panel-top"><span>system_status</span><span class="online"><i></i> ONLINE</span></div>
-        <div class="terminal-body">
-          <p class="terminal-muted">~/nikhil/portfolio</p>
-          <p><span class="prompt">$</span> whoami</p>
-          <p class="terminal-output">Nikhil Sah</p>
-          <p><span class="prompt">$</span> focus --current</p>
-          <p class="terminal-output">Cloud Computing</p>
-          <p><span class="prompt">$</span> learning --next</p>
-          <p class="terminal-output">Linux · SQL · Cloud</p>
-          <p class="terminal-cursor">▌</p>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section">
+
+        <div class="container">
+
+            <p class="section-subtitle">01 / INTRODUCTION</p>
+
+            <h2 class="section-title">About Me</h2>
+
+            <div class="about-card">
+
+                <p>
+                    Hey! I'm Nikhil Sah, currently pursuing
+                    Third Year BSc Information Technology
+                    (TYBSc IT) from the University of Mumbai.
+                </p>
+
+                <p>
+                    I have basic knowledge of Linux commands,
+                    SQL commands, HTML and CSS. I am also
+                    learning the fundamentals of Cloud Computing.
+                </p>
+
+                <p>
+                    I enjoy exploring new technologies,
+                    understanding how systems work and
+                    improving my technical knowledge.
+                </p>
+
+                <p>
+                    My goal is to build a career in Cloud Computing,
+                    gain practical experience and keep learning
+                    new technologies.
+                </p>
+
+            </div>
+
         </div>
-        <div class="panel-bottom"><span>PORTFOLIO TERMINAL</span><span>v1.0</span></div>
-      </div>
+
     </section>
 
-    <section class="section container" id="about">
-      <div class="section-heading"><p class="eyebrow">01 / ABOUT</p><h2>A little about me</h2></div>
-      <div class="about-card">
-        <p>I'm currently pursuing a BSc in Information Technology. I'm interested in Cloud Computing and enjoy exploring how technology helps people store, manage and access information. I have worked with HTML, CSS, SQL and Linux commands, and I'm continuing to develop my skills through learning and practice.</p>
-        <div class="about-tags"><span>Curious learner</span><span>Problem solving</span><span>Teamwork</span></div>
-      </div>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="section alternate">
+
+        <div class="container">
+
+            <p class="section-subtitle">02 / TECHNICAL ABILITIES</p>
+
+            <h2 class="section-title">My Technical Skills</h2>
+
+            <p class="section-description">
+                Here are some technologies and concepts
+                I have started learning.
+            </p>
+
+            <div class="skills-grid">
+
+
+                <div class="skill-card">
+
+                    <div class="skill-icon">☁</div>
+
+                    <span class="module-label">MODULE_01</span>
+
+                    <h3>Cloud Computing</h3>
+
+                    <p>
+                        Basic understanding of cloud computing
+                        concepts, services and infrastructure.
+                    </p>
+
+                    <span class="level">Currently Learning</span>
+
+                </div>
+
+
+                <div class="skill-card">
+
+                    <div class="skill-icon">⌨</div>
+
+                    <span class="module-label">MODULE_02</span>
+
+                    <h3>Linux</h3>
+
+                    <p>
+                        Basic Linux commands, terminal navigation,
+                        directory management and file operations.
+                    </p>
+
+                    <span class="level">Basic Knowledge</span>
+
+                </div>
+
+
+                <div class="skill-card">
+
+                    <div class="skill-icon">▤</div>
+
+                    <span class="module-label">MODULE_03</span>
+
+                    <h3>SQL</h3>
+
+                    <p>
+                        Basic SQL commands such as SELECT,
+                        INSERT, UPDATE and DELETE.
+                    </p>
+
+                    <span class="level">Basic Knowledge</span>
+
+                </div>
+
+
+                <div class="skill-card">
+
+                    <div class="skill-icon">🌐</div>
+
+                    <span class="module-label">MODULE_04</span>
+
+                    <h3>HTML</h3>
+
+                    <p>
+                        Basic knowledge of HTML tags,
+                        elements and webpage structure.
+                    </p>
+
+                    <span class="level">Basic Knowledge</span>
+
+                </div>
+
+
+                <div class="skill-card">
+
+                    <div class="skill-icon">🎨</div>
+
+                    <span class="module-label">MODULE_05</span>
+
+                    <h3>CSS</h3>
+
+                    <p>
+                        Basic knowledge of CSS styling,
+                        layouts and webpage design.
+                    </p>
+
+                    <span class="level">Basic Knowledge</span>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
     </section>
 
-    <section class="section container" id="skills">
-      <div class="section-heading"><p class="eyebrow">02 / SKILLS</p><h2>Tools & technologies</h2></div>
-      <div class="skill-grid">
-        <article class="skill-card"><span class="skill-icon">⌘</span><h3>Linux</h3><p>File management, directory operations and grep command.</p></article>
-        <article class="skill-card"><span class="skill-icon">▤</span><h3>SQL</h3><p>Using SELECT, INSERT, UPDATE and DELETE queries.</p></article>
-        <article class="skill-card"><span class="skill-icon">◇</span><h3>HTML</h3><p>Creating webpage structures using HTML.</p></article>
-        <article class="skill-card"><span class="skill-icon">✳</span><h3>CSS</h3><p>Styling webpages with layouts, colors and responsive design.</p></article>
-        <article class="skill-card"><span class="skill-icon">☁</span><h3>Cloud Computing</h3><p>Exploring cloud concepts, services and infrastructure.</p></article>
-      </div>
+
+    <!-- LINUX KNOWLEDGE -->
+    <section class="section">
+
+        <div class="container">
+
+            <p class="section-subtitle">03 / COMMAND LINE</p>
+
+            <h2 class="section-title">Linux Commands</h2>
+
+            <p class="section-description">
+                Some basic Linux commands I have practiced.
+            </p>
+
+            <div class="commands-grid">
+
+                <div class="command">pwd</div>
+                <div class="command">ls</div>
+                <div class="command">cd</div>
+                <div class="command">mkdir</div>
+                <div class="command">touch</div>
+                <div class="command">cat</div>
+                <div class="command">cp</div>
+                <div class="command">mv</div>
+                <div class="command">rm</div>
+                <div class="command">whoami</div>
+                <div class="command">sudo</div>
+                <div class="command">chmod</div>
+
+            </div>
+
+        </div>
+
     </section>
 
-    <section class="section container" id="learning">
-      <div class="section-heading"><p class="eyebrow">03 / PRACTICAL LEARNING</p><h2>Linux file management</h2><p class="section-intro">Some command-line tasks I am learning and practising.</p></div>
-      <div class="command-grid">
-        <div class="command-card"><code>touch notes.txt</code><span>Create a new file</span></div>
-        <div class="command-card"><code>mkdir folder</code><span>Create a folder</span></div>
-        <div class="command-card"><code>cp notes.txt copy.txt</code><span>Copy a file</span></div>
-        <div class="command-card"><code>mv notes.txt folder/</code><span>Move a file</span></div>
-        <div class="command-card"><code>mv old.txt new.txt</code><span>Rename a file</span></div>
-        <div class="command-card"><code>rm notes.txt</code><span>Delete a file</span></div>
-        <div class="command-card"><code>rmdir folder</code><span>Delete an empty folder</span></div>
-        <div class="command-card"><code>ls -la</code><span>View files and directories</span></div>
-      </div>
-      <div class="grep-card">
-        <div><p class="eyebrow">TEXT SEARCH</p><h3>Working with grep</h3><p>Use <code>grep</code> to search for a word or text inside a file and display the lines that match.</p></div>
-        <div class="grep-example"><span class="terminal-muted"># Find “error” in a log file</span><br><code>grep "error" app.log</code></div>
-      </div>
+
+    <!-- LEARNING JOURNEY -->
+    <section id="journey" class="section alternate">
+
+        <div class="container">
+
+            <p class="section-subtitle">04 / MY PROGRESS</p>
+
+            <h2 class="section-title">Learning Journey</h2>
+
+            <div class="journey-list">
+
+
+                <div class="journey-item">
+
+                    <span class="journey-dot"></span>
+
+                    <h3>Cloud Computing Fundamentals</h3>
+
+                    <p>
+                        Understanding cloud concepts,
+                        benefits, service models and
+                        deployment models.
+                    </p>
+
+                    <span class="level">Currently Learning</span>
+
+                </div>
+
+
+                <div class="journey-item">
+
+                    <span class="journey-dot"></span>
+
+                    <h3>Linux Fundamentals</h3>
+
+                    <p>
+                        Practicing basic Linux commands,
+                        terminal navigation and file management.
+                    </p>
+
+                    <span class="level">Basic Knowledge</span>
+
+                </div>
+
+
+                <div class="journey-item">
+
+                    <span class="journey-dot"></span>
+
+                    <h3>Database Fundamentals</h3>
+
+                    <p>
+                        Learning basic SQL commands
+                        and database operations.
+                    </p>
+
+                    <span class="level">Basic Knowledge</span>
+
+                </div>
+
+
+                <div class="journey-item">
+
+                    <span class="journey-dot"></span>
+
+                    <h3>Exploring Cloud Platforms</h3>
+
+                    <p>
+                        My next learning goal is to explore
+                        cloud platforms and understand
+                        their different services.
+                    </p>
+
+                    <span class="level">Learning Goal</span>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
     </section>
 
-    <section class="section container" id="education">
-      <div class="section-heading"><p class="eyebrow">04 / EDUCATION</p><h2>My education</h2></div>
-      <article class="education-card">
-        <div class="education-mark">BSc<br><span>IT</span></div>
-        <div class="education-info"><p class="eyebrow">CURRENTLY PURSUING</p><h3>Bachelor of Science in Information Technology</h3><p>Pune Vidyarthi Griha's College of Science and Technology</p><p>University of Mumbai</p></div>
-        <div class="graduation"><span>EXPECTED GRADUATION</span><strong>2027</strong></div>
-      </article>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section">
+
+        <div class="container">
+
+            <p class="section-subtitle">05 / ACADEMIC DETAILS</p>
+
+            <h2 class="section-title">Education</h2>
+
+            <div class="education-card">
+
+                <span class="education-year">
+                    CURRENTLY PURSUING
+                </span>
+
+                <h3>
+                    Bachelor of Science in Information Technology
+                </h3>
+
+                <p>
+                    Pune Vidyarthi Griha's College of Science
+                    and Technology
+                </p>
+
+                <p>University of Mumbai</p>
+
+                <span class="level">TYBSc IT</span>
+
+            </div>
+
+
+            <div class="education-card">
+
+                <span class="education-year">2024</span>
+
+                <h3>
+                    Higher Secondary Certificate (12th)
+                </h3>
+
+                <p>12th Standard Completed</p>
+
+            </div>
+
+        </div>
+
     </section>
 
-    <section class="section container contact-section" id="contact">
-      <div class="section-heading"><p class="eyebrow">05 / CONTACT</p><h2>Let's connect</h2><p class="section-intro">Feel free to reach out or connect with me online.</p></div>
-      <div class="contact-grid">
-        <a class="contact-card" href="mailto:nikhilmanojsah143@gmail.com"><span>Email</span><strong>nikhilmanojsah143@gmail.com ↗</strong></a>
-        <a class="contact-card" href="tel:+919321028030"><span>Phone</span><strong>+91 93210 28030 ↗</strong></a>
-        <a class="contact-card" href="https://www.linkedin.com/in/nikhil-sah-89baa2455/" target="_blank" rel="noopener"><span>LinkedIn</span><strong>Connect with me ↗</strong></a>
-        <a class="contact-card" href="https://github.com/nikhilmanojsah143-netizen" target="_blank" rel="noopener"><span>GitHub</span><strong>View my profile ↗</strong></a>
-      </div>
-    </section>
-  </main>
 
-  <footer class="footer container"><span>© <span id="year"></span> Nikhil Sah</span><span>Learning. Building. Growing.</span></footer>
-  <script src="script.js"></script>
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section alternate">
+
+        <div class="container">
+
+            <p class="section-subtitle">06 / GET IN TOUCH</p>
+
+            <h2 class="section-title">Let's Connect</h2>
+
+            <p class="section-description">
+                I'm always interested in learning,
+                connecting with people and exploring
+                new opportunities in the IT field.
+            </p>
+
+            <div class="contact-card">
+
+                <p>
+                    <strong>Email:</strong>
+
+                    <a href="mailto:nikhilmanojsah143@gmail.com">
+                        nikhilmanojsah143@gmail.com
+                    </a>
+                </p>
+
+
+                <p>
+                    <strong>Phone:</strong>
+
+                    <a href="tel:9321028030">
+                        9321028030
+                    </a>
+                </p>
+
+
+                <p>
+                    <strong>LinkedIn:</strong>
+
+                    <a href="https://www.linkedin.com/in/nikhil-sah-89baa2455/"
+                       target="_blank" rel="noopener noreferrer">
+                        My LinkedIn Profile ↗
+                    </a>
+                </p>
+
+
+                <p>
+                    <strong>GitHub:</strong>
+
+                    <a href="https://github.com/nikhilmanojsah143-netizen"
+                       target="_blank" rel="noopener noreferrer">
+                        My GitHub Profile ↗
+                    </a>
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            © <span id="year"></span> Nikhil Sah.
+            Made with HTML & CSS.
+        </p>
+
+        <p class="footer-status">
+            SYSTEM STATUS: ONLINE
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
 </body>
 </html>
